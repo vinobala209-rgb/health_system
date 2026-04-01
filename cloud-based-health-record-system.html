@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud-Based Health Record Management System</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+    body {
+      background: #f0f4f8;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #003366;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+    header .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    header .logo svg {
+      width: 32px;
+      height: 32px;
+      fill: #fff;
+    }
+    header h1 {
+      font-size: 1.5rem;
+      font-weight: 500;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .hero h2 {
+      font-size: 1.8rem;
+      margin-bottom: 0.8rem;
+      color: #003366;
+    }
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto 1.2rem;
+    }
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 1.4rem;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      max-width: 320px;
+    }
+    .card h3 {
+      margin-bottom: 0.6rem;
+      color: #003366;
+      font-size: 1.3rem;
+    }
+    .card ul {
+      list-style: none;
+    }
+    .card li {
+      margin: 0.4rem 0;
+      padding-left: 1.2rem;
+      position: relative;
+      font-size: 0.95rem;
+    }
+    .card li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #0077cc;
+    }
+    .roles {
+      margin-top: 2rem;
+    }
+    .roles h3 {
+      text-align: center;
+      margin-bottom: 1rem;
+      color: #003366;
+    }
+    .role-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+    .role-table th,
+    .role-table td {
+      border: 1px solid #ddd;
+      padding: 0.7rem;
+      text-align: left;
+    }
+    .role-table th {
+      background: #e9f1fa;
+      color: #003366;
+    }
+    .mini-icon {
+      width: 18px;
+      height: 18px;
+      fill: #0077cc;
+      vertical-align: middle;
+      margin-right: 4px;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      background: #003366;
+      color: #fff;
+      margin-top: 3rem;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <!-- Medical + symbol (logo) -->
+      <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="16" cy="16" r="14" stroke="white" stroke-width="2" fill="none"/>
+        <line x1="16" y1="8" x2="16" y2="24" stroke="white" stroke-width="3"/>
+        <line x1="8" y1="16" x2="24" y2="16" stroke="white" stroke-width="3"/>
+      </svg>
+      <h1>Cloud-Based Health Record Management System</h1>
+    </div>
+    <nav>
+      <a href="#problem">Problem</a>
+      <a href="#features">Features</a>
+      <a href="#roles">Roles</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="problem">
+      <h2>Secure, Cloud‑Based Health Record Management</h2>
+      <p>
+        Hospitals need a web‑based system to store and access patient records securely
+        while ensuring privacy, scalability, and easy communication between doctors
+        and patients. This project focuses on three core aspects:
+      </p>
+      <ul style="list-style: none; margin: 1rem auto; max-width: 600px; text-align: left;">
+        <li>
+          <svg class="mini-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" fill="none" stroke="currentColor"/>
+            <path d="M12 7v5l3 3" stroke="currentColor" stroke-linecap="round"/>
+          </svg>
+          Secure data access using encryption (in‑transit and at‑rest).
+        </li>
+        <li>
+          <svg class="mini-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10z" fill="none" stroke="currentColor"/>
+            <path d="M12 12v6M8 16h8" stroke="currentColor"/>
+          </svg>
+          Role‑based access control (doctor, patient, admin).
+        </li>
+        <li>
+          <svg class="mini-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 8A10 10 0 0 0 8 18a10 10 0 0 0 10 10 10 10 0 0 0 10-10 10 10 0 0 0-10-10z" fill="none" stroke="currentColor"/>
+            <path d="M12 12v6M8 16h8" stroke="currentColor"/>
+          </svg>
+          Real‑time appointment and messaging features.
+        </li>
+      </ul>
+    </section>
+
+    <section id="features">
+      <h2 style="text-align: center; margin-bottom: 1.5rem; color: #003366;">
+        Key Project Focus Areas
+      </h2>
+      <div class="card-container">
+        <div class="card">
+          <h3>Secure Data Access</h3>
+          <ul>
+            <li>End‑to‑end encryption for sensitive health records.</li>
+            <li>Secure login with multi‑factor authentication (MFA).</li>
+            <li>Role‑based permissions to minimize exposure of patient data.</li>
+            <li>Compliance‑oriented design suitable for modern privacy laws.</li>
+          </ul>
+          <p style="margin-top: 0.8rem; font-size: 0.9rem;">
+            <svg class="mini-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="currentColor"/>
+              <polyline points="9,12 12,15 15,12" stroke="currentColor" fill="none"/>
+            </svg>
+            Secure by design.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Role‑Based Access Control</h3>
+          <ul>
+            <li>Admin users manage users, roles, and system settings.</li>
+            <li>Doctors can view and update their assigned patient records.</li>
+            <li>Patients can view their own records and contact doctors.</li>
+            <li>Fine‑grained permissions prevent unauthorized access.</li>
+          </ul>
+          <p style="margin-top: 0.8rem; font-size: 0.9rem;">
+            <svg class="mini-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="4" stroke="currentColor" fill="none"/>
+              <path d="M12 8v8M8 12h8" stroke="currentColor"/>
+            </svg>
+            Role‑based access.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Real‑Time Communication</h3>
+          <ul>
+            <li>Online appointment booking and calendar synchronization.</li>
+            <li>Notification system for appointment changes and reminders.</li>
+            <li>Secure in‑app messaging between doctors and patients.</li>
+            <li>Cloud‑based backend for high availability and scalability.</li>
+          </ul>
+          <p style="margin-top: 0.8rem; font-size: 0.9rem;">
+            <svg class="mini-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 8A10 10 0 0 0 8 18a10 10 0 0 0 10 10 10 10 0 0 0 10-10 10 10 0 0 0-10-10z" fill="none" stroke="currentColor"/>
+              <path d="M12 12v6M8 16h8" stroke="currentColor"/>
+            </svg>
+            Real‑time cloud messaging.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="roles" id="roles">
+      <h3>Role‑Based Access Overview</h3>
+      <table class="role-table">
+        <tr>
+          <th>Role</th>
+          <th>Access To Patient Records</th>
+          <th>Appointment Management</th>
+          <th>Chat / Messaging</th>
+          <th>Admin Controls</th>
+        </tr>
+        <tr>
+          <td>Admin</td>
+          <td>Full read / edit (authorized)</td>
+          <td>View / reschedule all</td>
+          <td>Monitor system messages</td>
+          <td>Yes (user, role, config)</td>
+        </tr>
+        <tr>
+          <td>Doctor</td>
+          <td>Read / edit own patients only</td>
+          <td>View / update own schedule</td>
+          <td>Direct chat with patients</td>
+          <td>Limited (own profile)</td>
+        </tr>
+        <tr>
+          <td>Patient</td>
+          <td>Read own record only</td>
+          <td>Book / view own appointments</td>
+          <td>Chat with assigned doctor</td>
+          <td>No</td>
+        </tr>
+      </table>
+    </section>
+
+    <section style="margin-top: 2.5rem; text-align: center;">
+      <h3 style="color: #003366;">How This System Helps Hospitals</h3>
+      <p>
+        Hospitals can reduce paperwork, avoid lost records, and improve doctor–patient communication<br />
+        using a secure, scalable, cloud‑based health record management system.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Cloud-Based Health Record Management System – Student Project | 2026</p>
+  </footer>
+
+</body>
+</html>
